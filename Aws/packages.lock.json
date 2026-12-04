@@ -4,9 +4,9 @@
     "net11.0": {
       "IPNetwork2": {
         "type": "Direct",
-        "requested": "[5.0.1, )",
-        "resolved": "5.0.1",
-        "contentHash": "t9/WGKCqeviplyVe3kGo6d7e3kNf4D6FNrf8iewktMB4VeMRY8VZTmYLvYt7sbsq/OmdtdjBc+gVqxGsNZ5W0Q=="
+        "requested": "[5.0.2, )",
+        "resolved": "5.0.2",
+        "contentHash": "sgFZtRlkODsFzdr3X+70Oqr/MFXyR0mCiSlfg6tKZNq4Lpeey1PGqUtrNNzRmN3I6KWlAct+pR2WccWuScX8bw=="
       },
       "Pulumi": {
         "type": "Direct",
