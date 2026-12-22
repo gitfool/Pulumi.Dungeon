@@ -137,8 +137,8 @@
       },
       "Scriban": {
         "type": "Transitive",
-        "resolved": "7.6.1",
-        "contentHash": "EHEiHXenLu4qbPE+pplWzPKX937juMGW5BPVCHF8pyllWvQP0H57BAtWxiyMTk4G+aKH8iHLKgcoYSHemP6DJg=="
+        "resolved": "7.7.0",
+        "contentHash": "xmTqRfXPH2VXY5Go2oQSbfyvy38+c9eIgyyKNZTlYgbx1+4YGLPJ0Q4xNOD0BwQwxRtyafgFT7J214kY5ZpTtg=="
       },
       "Semver": {
         "type": "Transitive",
@@ -191,7 +191,7 @@
           "Pulumi": "[3.38.0, )",
           "Pulumi.Aws": "[5.11.0, )",
           "Pulumi.Kubernetes": "[3.20.5, )",
-          "Scriban": "[7.6.1, )",
+          "Scriban": "[7.7.0, )",
           "YamlDotNet": "[18.1.1, )"
         }
       }
